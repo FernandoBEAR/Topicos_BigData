@@ -16,7 +16,7 @@
 13. Apache Airflow (Orquestación)
 14. SSH (Conexión Remota)
 
-## METODOLOGÍAS
+## METODOLOGÍAS - 
 
 - Arquitectura Medallon (ETL Avanzado) --> Lakehouse
 - Dama-Book
